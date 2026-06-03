@@ -1,0 +1,33 @@
+{
+  "info": {
+    "_postman_id": "cbcf554d-0257-4e90-9dbb-75d42c20eafd",
+    "name": "Postman Import Smoke Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List Departments",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/v1/departments/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "departments",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
